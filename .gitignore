@@ -1,0 +1,31 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local environment
+local.properties
+.tools/
+
+# IDE
+.idea/
+*.iml
+captures/
+.externalNativeBuild
+.cxx
+
+# Signing and bundle artifacts
+*.aab
+*.keystore
+*.jks
+
+# Debug snapshots
+device-*.png
+device-*.xml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Release APK is intentionally tracked
+!releases/*.apk
